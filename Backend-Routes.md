@@ -1,5 +1,6 @@
 ### Users
 * GET /api/users/:userId
+<br>
 Gets a particular user back from the database.
 * POST /api/users
 Adds a user back to the database.
